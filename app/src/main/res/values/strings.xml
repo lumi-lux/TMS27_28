@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">TMS27_28</string>
+    <string name="price_format">$%1$.2f</string>
+</resources>
